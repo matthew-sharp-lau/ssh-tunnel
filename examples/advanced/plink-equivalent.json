@@ -1,0 +1,17 @@
+{
+  "tunnels": [
+    {
+      "name": "plink-reverse-tunnel-example",
+      "type": "remote",
+      "local_addr": "127.0.0.1:8004",
+      "remote_addr": "0.0.0.0:8004",
+      "server_addr": "ddd.orbxy.com:22",
+      "username": "root",
+      "private_key": "D:\\assets\\idkey\\id_ed25519",  // OpenSSH format (converted from .ppk)
+      "keep_alive": true,
+      "reconnect": true,
+      "reconnect_interval": 10,
+      "enable": true
+    }
+  ]
+}

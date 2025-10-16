@@ -1,0 +1,50 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build
+*.o
+*.a
+*.mod
+*.sum
+
+# Go workspace
+go.work
+go.work.sum
+
+# Binaries
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test artifacts
+coverage.out
+*.test
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Configuration (if you want to keep your actual config private)
+config.json
+*.config.json
+
+# Keys
+*.key
+*.pem
+*.cert
+
+dist/
